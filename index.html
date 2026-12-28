@@ -3,7 +3,17 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Darshita Bansal — Portfolio</title>
+<title>Darshita Bansal — Software Engineer | Full-Stack, Flutter & AI</title>
+<meta name="description" content="Darshita Bansal, AI & Data Science student at IIIT Raichur. Full-stack, Flutter and networking projects, including ChunkSwarm and MediSync."/>
+<link rel="canonical" href="https://darshitabansal.netlify.app/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Darshita Bansal — Software Engineer"/>
+<meta property="og:description" content="Full-stack systems, mobile apps and AI-driven products."/>
+<meta property="og:url" content="https://darshitabansal.netlify.app/"/>
+<meta property="og:image" content="https://darshitabansal.netlify.app/preview.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316140F'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' text-anchor='middle' fill='%23D4AF72'%3EDB%3C/text%3E%3C/svg%3E"/>
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet"/>
 <style>
   /* ── LIGHT THEME ── */
@@ -252,7 +262,7 @@
   }
   [data-theme="dark"] .hero-photo { filter: brightness(0.9) contrast(1.05); }
   .hero-socials {
-    position: absolute; right: -50px; top: 50%;
+    position: absolute; right: -130px; top: 50%;
     transform: translateY(-50%) rotate(90deg);
     display: flex; gap: 1.5rem; z-index: 3;
   }
@@ -440,7 +450,7 @@
 
   /* ACHIEVEMENTS */
   #achievements { background: var(--bg-main); }
-  .achievements-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .achievements-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
   .achievement-card {
     border: 1px solid var(--border); padding: 2rem; background: var(--card-bg);
     transition: all 0.3s; position: relative; overflow: hidden;
@@ -456,8 +466,20 @@
   .achievement-title { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 600; color: var(--text-main); margin-bottom: 0.5rem; transition: color 0.4s; }
   .achievement-desc { font-size: 0.8rem; color: var(--text-muted); line-height: 1.7; font-weight: 300; transition: color 0.4s; }
 
+  /* CERTIFICATIONS */
+  #certifications { background: var(--bg-alt); }
+  .cert-list { border-top: 1px solid var(--border); }
+  .cert-row {
+    display: grid; grid-template-columns: 1fr auto auto; gap: 2.5rem; align-items: center;
+    padding: 1.5rem 0; border-bottom: 1px solid var(--border);
+  }
+  .cert-name { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 600; color: var(--text-main); }
+  .cert-id { font-family: 'DM Mono', monospace; font-size: 0.7rem; color: var(--text-muted); margin-top: 0.3rem; }
+  .cert-score { font-size: 0.85rem; color: var(--gold); font-weight: 500; white-space: nowrap; }
+  .cert-note { font-size: 0.85rem; line-height: 1.8; color: var(--text-muted); margin-top: 1rem; max-width: 620px; }
+
   /* CONTACT */
-  #contact { background: var(--bg-alt); }
+  #contact { background: var(--bg-main); }
   .contact-layout { display: grid; grid-template-columns: 1fr 1.4fr; gap: 5rem; align-items: start; }
   .contact-detail {
     display: flex; align-items: flex-start; gap: 1.2rem;
@@ -549,7 +571,16 @@
     .form-row{grid-template-columns:1fr;}
     .achievements-grid{grid-template-columns:1fr;}
     footer{flex-direction:column;gap:0.5rem;}
+    .cert-row{grid-template-columns:1fr auto;gap:0.8rem 1.5rem;}
+    .cert-row > div:first-child{grid-column:1 / -1;}
   }
+  @media(hover:none){ .cursor,.cursor-ring{display:none;} }
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    .scroll-hint{animation:none;}
+    .fade-up{opacity:1;transform:none;transition:none;}
+  }
+  a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
 </style>
 </head>
 <body>
@@ -571,9 +602,10 @@
     <li><a href="#skills">Skills</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#experience">Experience</a></li>
+    <li><a href="#certifications">Certifications</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
-  <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+  <button class="hamburger" id="hamburger" aria-label="Open menu" onclick="toggleMenu()">
     <span></span><span></span><span></span>
   </button>
 </nav>
@@ -594,13 +626,12 @@
   <div class="hero-right fade-up delay-2">
     <div class="hero-img-wrap">
       <div class="hero-img-frame"></div>
-        <img class="hero-photo" src="IMG-20251218-WA00061.jpg" alt="Darshita Bansal" />      </div>
-    </div>
-    </div>
-    <div class="hero-socials">
-      <a href="https://github.com/darshita2110/" target="_blank">GitHub</a>
-      <a href="https://www.linkedin.com/in/darshita-bansal-842007324" target="_blank">LinkedIn</a>
-      <a href="mailto:darshitabansal211005@gmail.com">Email</a>
+      <img class="hero-photo" src="IMG-20251218-WA00061.jpg" alt="Darshita Bansal" />
+      <div class="hero-socials">
+      <a href="https://github.com/darshita2110/" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/darshita-bansal-842007324" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:darshitabansal211005@gmail.com">Email</a>
+      </div>
     </div>
   </div>
   <div class="scroll-hint"><div class="scroll-line"></div>Scroll</div>
@@ -615,7 +646,7 @@
   <div class="about-grid">
     <div class="about-text fade-up">
       <p>I'm Darshita Bansal, a B.Tech student in Artificial Intelligence and Data Science at IIIT Raichur. I'm a software engineer at heart — comfortable across the full stack, with a competitive-programming background that keeps my fundamentals in data structures, algorithms, and complexity sharp.</p>
-      <p>My work spans backend and systems engineering (Node.js, FastAPI, PostgreSQL query optimization, WebSockets, microservices), modern web and mobile frontends (React/Next.js, Flutter), and Generative AI integration. From a real-time crowd-safety platform handling 1000+ concurrent sessions to an AI-powered travel ecosystem, I bring both technical depth and product thinking to every project.</p>
+      <p>My work spans backend and systems engineering (Node.js, FastAPI, PostgreSQL query optimization, TCP sockets, microservices), modern web and mobile frontends (React/Next.js, Flutter), and Generative AI integration. My projects range from a peer-to-peer file-sharing system on raw TCP sockets and a medication-coordination platform for families to a crowd-safety app and an AI-powered travel guide.</p>
       <p>Beyond code, I coordinate DevX Club at IIIT Raichur — setting up CI/CD pipelines and engineering standards, mentoring 50+ peers, and running code reviews and hackathons.</p>
       <div class="about-highlights">
         <div class="highlight-item fade-up delay-1">
@@ -629,14 +660,14 @@
           <div class="highlight-icon">⚙️</div>
           <div class="highlight-text">
             <strong>Systems & Backend</strong>
-            <span>REST APIs, WebSockets, microservices & optimized PostgreSQL/MongoDB</span>
+            <span>REST APIs, TCP sockets, microservices & optimized PostgreSQL/MongoDB</span>
           </div>
         </div>
         <div class="highlight-item fade-up delay-3">
           <div class="highlight-icon">🧮</div>
           <div class="highlight-text">
             <strong>Competitive Programmer</strong>
-            <span>CodeChef 3★ (1609) · 450+ problems across DSA, DP & graphs</span>
+            <span>CodeChef 3★ (1609) · LeetCode 1507 · 500+ problems solved</span>
           </div>
         </div>
       </div>
@@ -645,7 +676,7 @@
       <div class="info-card"><div class="info-card-label">Current Status</div><div class="info-card-value">B.Tech AI & Data Science — IIIT Raichur</div></div>
       <div class="info-card"><div class="info-card-label">CGPA</div><div class="info-card-value">8.34 / 10.0</div></div>
       <div class="info-card"><div class="info-card-label">Batch</div><div class="info-card-value">2024 – 2028</div></div>
-      <div class="info-card"><div class="info-card-label">Role</div><div class="info-card-value">Coordinator, DevX Club</div></div>
+      <div class="info-card"><div class="info-card-label">Currently</div><div class="info-card-value">Mobile App Developer Intern, Instabroad Medical</div></div>
       <div class="info-card"><div class="info-card-label">Email</div><div class="info-card-value"><a href="mailto:darshitabansal211005@gmail.com" style="color:var(--gold);text-decoration:none">darshitabansal211005@gmail.com</a></div></div>
     </div>
   </div>
@@ -663,7 +694,7 @@
       <div class="skill-cat-title">Languages</div>
       <div class="skill-tags">
         <span class="skill-tag highlighted">C/C++</span><span class="skill-tag highlighted">Python</span><span class="skill-tag highlighted">JavaScript</span>
-        <span class="skill-tag highlighted">TypeScript</span><span class="skill-tag">Java</span><span class="skill-tag">Dart</span>
+        <span class="skill-tag highlighted">TypeScript</span><span class="skill-tag">Go</span><span class="skill-tag">Java</span><span class="skill-tag">Dart</span>
         <span class="skill-tag">SQL</span><span class="skill-tag">HTML5/CSS3</span>
       </div>
     </div>
@@ -696,7 +727,7 @@
       <div class="skill-cat-title">AI & Generative AI</div>
       <div class="skill-tags">
         <span class="skill-tag highlighted">Gemini API</span><span class="skill-tag highlighted">Prompt Engineering</span>
-        <span class="skill-tag">LLM / Agentic Workflows</span><span class="skill-tag">Gen AI Tools</span>
+        <span class="skill-tag">LLM / Agentic Workflows</span><span class="skill-tag">Claude AI</span><span class="skill-tag">OpenAI ChatGPT</span>
       </div>
     </div>
     <div class="skill-category fade-up delay-3">
@@ -704,7 +735,7 @@
       <div class="skill-cat-title">CS Fundamentals & DevOps</div>
       <div class="skill-tags">
         <span class="skill-tag highlighted">DSA</span><span class="skill-tag highlighted">System Design</span><span class="skill-tag">OOP</span>
-        <span class="skill-tag">DBMS</span><span class="skill-tag">Operating Systems</span><span class="skill-tag">Microservices</span>
+        <span class="skill-tag">DBMS</span><span class="skill-tag">Operating Systems</span><span class="skill-tag">Computer Networks</span><span class="skill-tag">Computer Architecture</span><span class="skill-tag">Microservices</span>
         <span class="skill-tag">Git/GitHub</span><span class="skill-tag">Docker</span><span class="skill-tag">CI/CD</span><span class="skill-tag">Agile/Scrum</span><span class="skill-tag">Vercel</span>
       </div>
     </div>
@@ -721,44 +752,83 @@
     <div class="project-card fade-up delay-1">
       <div class="project-card-top">
         <div class="project-num">01</div>
-        <div class="project-name">CrowdBuddy</div>
-        <div class="project-subtitle">Real-Time Crowd Management Platform · Distributed Systems</div>
+        <div class="project-name">ChunkSwarm</div>
+        <div class="project-subtitle">Peer-to-Peer File Sharing · Computer Networks</div>
       </div>
       <div class="project-card-body">
-        <p class="project-desc">A real-time public-safety platform for large-scale events — a Flutter frontend backed by Python microservices, streaming low-latency analytics and emergency alerts over WebSockets.</p>
+        <p class="project-desc">A hybrid peer-to-peer file-sharing system on raw TCP sockets: a tracker tells peers who has a file, and the file moves directly between them in 1 MiB chunks.</p>
         <ul class="project-bullets">
-          <li>Built the Flutter frontend with Provider/Bloc state management, integrating Python microservices for real-time analytics via WebSockets</li>
-          <li>Designed a Firestore event-driven architecture with optimized triggers, supporting 1000+ concurrent sessions with low-latency emergency alerts</li>
-          <li>Implemented thread-safe REST API polling with O(log n) priority queues for non-blocking alert dispatch</li>
+          <li>Downloads from several peers in parallel, measured 3.6x faster with 4 peers than with 1 (each limited to 5 MB/s)</li>
+          <li>Checks every chunk with SHA-256, drops bad peers and refetches their chunks from the others; interrupted downloads resume</li>
+          <li>Covered by 121 automated tests, run by GitHub Actions on Linux and Windows</li>
         </ul>
         <div class="project-stack">
-          <span class="stack-tag">Flutter</span><span class="stack-tag">Dart</span><span class="stack-tag">Firebase/Firestore</span>
-          <span class="stack-tag">Python</span><span class="stack-tag">WebSockets</span><span class="stack-tag">REST APIs</span><span class="stack-tag">Provider/Bloc</span>
+          <span class="stack-tag">Python</span><span class="stack-tag">TCP Sockets</span><span class="stack-tag">Multithreading</span><span class="stack-tag">Flask</span><span class="stack-tag">SQLite</span><span class="stack-tag">GitHub Actions</span>
         </div>
         <div class="project-links">
-          <a href="https://github.com/darshita2110/" target="_blank" class="project-link">↗ GitHub</a>
+          <a href="https://github.com/darshita2110/chunkswarm" target="_blank" rel="noopener" class="project-link">↗ GitHub</a>
         </div>
       </div>
     </div>
     <div class="project-card fade-up delay-2">
       <div class="project-card-top">
         <div class="project-num">02</div>
-        <div class="project-name">Culture Connect</div>
-        <div class="project-subtitle">AI-Powered Heritage Travel Ecosystem · Cloud & Gen AI</div>
+        <div class="project-name">MediSync</div>
+        <div class="project-subtitle">Medication Coordination for Families · Full-Stack, in development</div>
       </div>
       <div class="project-card-body">
-        <p class="project-desc">A heritage-travel platform that generates personalized itineraries with the Gemini LLM, built on a FastAPI backend and a React/Next.js frontend with offline-first sync.</p>
+        <p class="project-desc">Tracks which doctor prescribed what for a patient with several specialists, and keeps family caregivers on one shared dose timeline.</p>
         <ul class="project-bullets">
-          <li>Built a FastAPI backend using the Gemini LLM API for personalized itinerary generation via AI/agentic workflows</li>
-          <li>Designed MongoDB + SQL indexing for O(1) geospatial lookups integrated with the Google Maps API</li>
-          <li>Implemented data-caching and offline-first sync on React/Next.js, cutting redundant API calls by ~60%</li>
+          <li>Built an Express 5 and PostgreSQL API with JWT auth and four caregiver roles checked on every patient route</li>
+          <li>Flags duplicate medicines across doctors, and prevents two caregivers from confirming the same dose</li>
+          <li>Added a background worker for dose reminders and family alerts, with a Flutter client and integration tests against PostgreSQL</li>
         </ul>
         <div class="project-stack">
-          <span class="stack-tag">React/Next.js</span><span class="stack-tag">Python/FastAPI</span><span class="stack-tag">Gemini LLM API</span>
-          <span class="stack-tag">Google Maps API</span><span class="stack-tag">MongoDB</span><span class="stack-tag">SQL</span>
+          <span class="stack-tag">Flutter</span><span class="stack-tag">Node.js/Express</span><span class="stack-tag">PostgreSQL</span><span class="stack-tag">JWT</span><span class="stack-tag">GitHub Actions</span>
         </div>
         <div class="project-links">
-          <a href="https://github.com/darshita2110/" target="_blank" class="project-link">↗ GitHub</a>
+          <a href="https://github.com/darshita2110/MediSync" target="_blank" rel="noopener" class="project-link">↗ GitHub</a>
+        </div>
+      </div>
+    </div>
+    <div class="project-card fade-up delay-1">
+      <div class="project-card-top">
+        <div class="project-num">03</div>
+        <div class="project-name">CrowdBuddy</div>
+        <div class="project-subtitle">Crowd Management Platform · Six-person team project</div>
+      </div>
+      <div class="project-card-body">
+        <p class="project-desc">Helps organisers and attendees at large events with crowd density, emergencies, lost persons and facilities. I worked on the Flutter attendee app.</p>
+        <ul class="project-bullets">
+          <li>Integrated the Flutter app with the team’s FastAPI and MongoDB backend over REST</li>
+          <li>Built app flows for events, crowd density, alerts, medical help, lost-person reports, exits and washrooms</li>
+        </ul>
+        <div class="project-stack">
+          <span class="stack-tag">Flutter</span><span class="stack-tag">Dart</span><span class="stack-tag">REST APIs</span><span class="stack-tag">FastAPI</span><span class="stack-tag">MongoDB</span><span class="stack-tag">Firebase Auth</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/darshita2110/Crowd_Management_System" target="_blank" rel="noopener" class="project-link">↗ GitHub</a>
+        </div>
+      </div>
+    </div>
+    <div class="project-card fade-up delay-2">
+      <div class="project-card-top">
+        <div class="project-num">04</div>
+        <div class="project-name">Culture Connect</div>
+        <div class="project-subtitle">AI-Powered Heritage Travel Guide · Mobile & Gen AI</div>
+      </div>
+      <div class="project-card-body">
+        <p class="project-desc">A Flutter app for exploring Indian cities through their food, dress, history, culture and tourist places, with content generated by Gemini.</p>
+        <ul class="project-bullets">
+          <li>Generates structured city guides with the Gemini API, with Groq and built-in data as fallbacks</li>
+          <li>Caches generated taglines and images in memory to avoid repeat API calls</li>
+          <li>Adds maps, a travel journal, and email and Google sign-in through Firebase Auth</li>
+        </ul>
+        <div class="project-stack">
+          <span class="stack-tag">Flutter</span><span class="stack-tag">Dart</span><span class="stack-tag">Gemini API</span><span class="stack-tag">Groq API</span><span class="stack-tag">Firebase Auth</span><span class="stack-tag">flutter_map</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/darshita2110/CultureConnect" target="_blank" rel="noopener" class="project-link">↗ GitHub</a>
         </div>
       </div>
     </div>
@@ -782,9 +852,9 @@
       <div class="timeline-right">
         <div class="timeline-role">Mobile App Developer Intern</div>
         <ul class="timeline-details">
-          <li>Building the company's cross-platform mobile app from scratch using Flutter & Dart, owning the frontend architecture through to deployment</li>
-          <li>Integrated the app with a Firebase backend (Firestore, Auth, Cloud Functions) for real-time sync, authentication, and push notifications</li>
-          <li>Designed responsive UI ensuring a seamless experience across iOS and Android</li>
+          <li>Architected a cross-platform MBBS-abroad consultancy app from scratch in Flutter/Dart: ~14 screens on iOS and Android from one codebase, cutting platform-specific code ~40% via a reusable component library</li>
+          <li>Designed role-based access separating admin and student experiences on a shared Firebase backend, enforcing least-privilege data access through Auth custom claims and Firestore security rules</li>
+          <li>Engineered a serverless Firebase backend (Firestore, Auth, Cloud Functions) for real-time sync of university listings, documents and consultation requests, cutting Firestore reads ~35% via pagination and offline-first caching</li>
         </ul>
       </div>
     </div>
@@ -799,21 +869,20 @@
         <ul class="timeline-details">
           <li>Set up CI/CD pipelines (GitHub Actions) and OOP standards; mentored 50+ peers on scalable system design</li>
           <li>Managed project lifecycles via Agile/Scrum, leading code reviews and testing adoption across club projects</li>
-          <li>Drive community-level projects to foster hands-on development experience among students</li>
         </ul>
       </div>
     </div>
     <div class="timeline-item">
       <div class="timeline-left">
-        <div class="timeline-period">Nov 2024 – Present</div>
+        <div class="timeline-period">Nov 2024 – Sept 2025</div>
         <div class="timeline-org">IIIT Raichur</div>
         <div class="timeline-type">Technical Contribution</div>
       </div>
       <div class="timeline-right">
         <div class="timeline-role">Website Team Member — Official Institute Website</div>
         <ul class="timeline-details">
-          <li>Optimized SSR for placement modules using Node.js, achieving 40% faster payload delivery</li>
-          <li>Built RESTful APIs with PostgreSQL indexing and query optimization, reducing latency by 35%</li>
+          <li>Cut placement-module load time by 40% via Node.js SSR code-splitting</li>
+          <li>Lowered p95 API latency by 35% with PostgreSQL composite indexes</li>
           <li>Collaborated through Git-based workflows with the core team, deploying via Vercel CI/CD</li>
         </ul>
       </div>
@@ -822,8 +891,8 @@
       <div class="edu-icon">🎓</div>
       <div>
         <div class="edu-degree">B.Tech — Artificial Intelligence & Data Science</div>
-        <div class="edu-inst">Indian Institute of Information Technology, Raichur &nbsp;·&nbsp; Aug 2024 – Present</div>
-        <div class="edu-meta">CGPA: 8.34 &nbsp;·&nbsp; Expected 2028</div>
+        <div class="edu-inst">Indian Institute of Information Technology, Raichur &nbsp;·&nbsp; Aug 2024 – May 2028 (Expected)</div>
+        <div class="edu-meta">CGPA: 8.34</div>
       </div>
     </div>
   </div>
@@ -843,13 +912,49 @@
     </div>
     <div class="achievement-card fade-up delay-2">
       <div class="achievement-icon">⚡</div>
-      <div class="achievement-title">150+ LeetCode Problems</div>
-      <div class="achievement-desc">Solved 150+ problems (darshita_bansal21) across dynamic programming, binary search, and graph topics, with consistent algorithmic problem-solving practice.</div>
+      <div class="achievement-title">LeetCode — Rating 1507</div>
+      <div class="achievement-desc">200+ problems solved and 13 contests attended (darshita_bansal21), with the 100 Days Badge 2026 and 135 active days in the past year.</div>
     </div>
     <div class="achievement-card fade-up delay-3">
+      <div class="achievement-icon">🐞</div>
+      <div class="achievement-title">Fastest Debugger — 2026</div>
+      <div class="achievement-desc">Won the debugging round at Code Conflux Showdown, IIIT Raichur's college tech fest.</div>
+    </div>
+    <div class="achievement-card fade-up delay-4">
       <div class="achievement-icon">🥈</div>
       <div class="achievement-title">Silver Medal — Sports</div>
       <div class="achievement-desc">Captained the College Girls Table Tennis Team to a Silver Medal at the Inter-IIIT Sports Meet 2024–25.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="section-header fade-up">
+    <div class="section-tag">Credentials</div>
+    <h2 class="section-title">Certified<br><em>skills</em></h2>
+    <p class="cert-note">MeitY and nasscom FutureSkills Prime assessments, all in the Gold category, issued 27 December 2026.</p>
+  </div>
+  <div class="cert-list fade-up">
+    <div class="cert-row">
+      <div><div class="cert-name">Gen AI Certification Program</div><div class="cert-id">FSP/2026/12/10661778</div></div>
+      <div class="cert-score">Gold · 100%</div>
+      <a href="certificates/gen-ai.pdf" target="_blank" rel="noopener" class="project-link" aria-label="View certificate: Gen AI Certification Program">↗ View</a>
+    </div>
+    <div class="cert-row">
+      <div><div class="cert-name">Full Stack Web Development Hybrid Training Program</div><div class="cert-id">FSP/2026/12/10661187</div></div>
+      <div class="cert-score">Gold · 95%</div>
+      <a href="certificates/full-stack-web-development.pdf" target="_blank" rel="noopener" class="project-link" aria-label="View certificate: Full Stack Web Development Hybrid Training Program">↗ View</a>
+    </div>
+    <div class="cert-row">
+      <div><div class="cert-name">Python Programming for Artificial Intelligence</div><div class="cert-id">FSP/2026/12/10661457</div></div>
+      <div class="cert-score">Gold · 89%</div>
+      <a href="certificates/python-for-ai.pdf" target="_blank" rel="noopener" class="project-link" aria-label="View certificate: Python Programming for Artificial Intelligence">↗ View</a>
+    </div>
+    <div class="cert-row">
+      <div><div class="cert-name">Course on Python</div><div class="cert-id">FSP/2026/12/10661605</div></div>
+      <div class="cert-score">Gold · 81%</div>
+      <a href="certificates/python.pdf" target="_blank" rel="noopener" class="project-link" aria-label="View certificate: Course on Python">↗ View</a>
     </div>
   </div>
 </section>
@@ -877,8 +982,8 @@
         </div>
       </div>
       <div class="contact-socials">
-        <a href="https://github.com/darshita2110/" target="_blank" class="social-btn">⌥ GitHub</a>
-        <a href="https://www.linkedin.com/in/darshita-bansal-842007324" target="_blank" class="social-btn">in LinkedIn</a>
+        <a href="https://github.com/darshita2110/" target="_blank" rel="noopener" class="social-btn">⌥ GitHub</a>
+        <a href="https://www.linkedin.com/in/darshita-bansal-842007324" target="_blank" rel="noopener" class="social-btn">in LinkedIn</a>
       </div>
     </div>
     <div class="fade-up delay-2">
@@ -957,11 +1062,13 @@
   const html = document.documentElement;
   const toggleBtn = document.getElementById('themeToggle');
   const icon = document.getElementById('themeIcon');
-  let dark = false;
+  let dark = html.getAttribute('data-theme') === 'dark';
+  icon.textContent = dark ? '☀️' : '🌙';
   toggleBtn.addEventListener('click',()=>{
     dark=!dark;
     html.setAttribute('data-theme', dark ? 'dark' : 'light');
     icon.textContent = dark ? '☀️' : '🌙';
+    try{localStorage.setItem('theme', dark ? 'dark' : 'light');}catch(e){}
   });
 
   // Contact form

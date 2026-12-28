@@ -20,16 +20,22 @@ AI & Data Science student at **IIIT Raichur** with a strong foundation in data s
 - 🎓 B.Tech in AI & Data Science · CGPA **8.34 / 10** · Class of 2028
 - 💼 Mobile App Developer Intern @ **Instabroad Medical**
 - 🛠 Coordinator @ **DevX Club** — mentoring 50+ developers
-- 🌐 Website Team Member @ **IIIT Raichur Official Site**
-- 🧮 CodeChef **3★ (1609)** · 450+ DSA problems across CodeChef & LeetCode
+- 🌐 Former Website Team Member @ **IIIT Raichur Official Site** (Nov 2024 – Sept 2025)
+- 🧮 CodeChef **3★ (1609)** · 500+ DSA problems across CodeChef & LeetCode
 - 📍 Raichur, Karnataka, India
+
+---
+
+## ▶️ Run it
+
+Plain HTML, CSS and JavaScript with no build step. Open `index.html` in a browser.
 
 ---
 
 ## 🛠 Skills
 
 **Languages**
-`C/C++` `Python` `JavaScript (ES6+)` `TypeScript` `Java` `Dart` `SQL` `HTML5/CSS3`
+`C/C++` `Python` `JavaScript (ES6+)` `TypeScript` `Go` `Java` `Dart` `SQL` `HTML5/CSS3`
 
 **Backend & Cloud**
 `Node.js (Express)` `Python (FastAPI, Flask)` `RESTful Web Services` `Firebase` `Java Spring`
@@ -50,20 +56,42 @@ AI & Data Science student at **IIIT Raichur** with a strong foundation in data s
 
 ## 🚀 Projects
 
-**CrowdBuddy — Real-Time Crowd Management Platform**
-Flutter frontend backed by Python microservices, streaming low-latency analytics and emergency alerts over WebSockets. Firestore event-driven architecture supporting 1000+ concurrent sessions; thread-safe REST polling with O(log n) priority queues.
-`Flutter` `Dart` `Firebase/Firestore` `Python` `WebSockets` `Provider/Bloc`
+**[ChunkSwarm: Peer-to-Peer File Sharing](https://github.com/darshita2110/chunkswarm)**
+Hybrid P2P file sharing on raw TCP sockets, with parallel downloads from several peers (**3.6x faster with 4 peers** than with 1, each limited to 5 MB/s), per-chunk SHA-256 checks, resume, and **121 automated tests** in CI.
+`Python` `TCP Sockets` `Multithreading` `Flask` `SQLite` `GitHub Actions`
 
-**Culture Connect — AI-Powered Heritage Travel Ecosystem**
-FastAPI backend using the Gemini LLM API for personalized itinerary generation via agentic workflows. MongoDB + SQL indexing for O(1) geospatial lookups with Google Maps API; offline-first React/Next.js sync cutting redundant API calls ~60%.
-`React/Next.js` `Python/FastAPI` `Gemini LLM API` `Google Maps API` `MongoDB` `SQL`
+**[MediSync: Medication Coordination for Families](https://github.com/darshita2110/MediSync)** (in development)
+Tracks which doctor prescribed what, flags duplicate medicines across doctors, and keeps caregivers on one dose timeline. Express 5 and PostgreSQL API with JWT auth, four caregiver roles and a reminder worker.
+`Flutter` `Node.js/Express` `PostgreSQL` `JWT` `GitHub Actions`
+
+**[CrowdBuddy: Crowd Management Platform](https://github.com/darshita2110/Crowd_Management_System)** (six-person team)
+Event-safety platform. I worked on the Flutter attendee app and integrated it with the team's FastAPI and MongoDB backend.
+`Flutter` `Dart` `REST APIs` `FastAPI` `MongoDB` `Firebase Auth`
+
+**[Culture Connect: AI-Powered Heritage Travel Guide](https://github.com/darshita2110/CultureConnect)**
+Flutter app that generates city guides (food, dress, history, culture, places) with the Gemini API, with Groq and built-in data as fallbacks.
+`Flutter` `Dart` `Gemini API` `Groq API` `Firebase Auth`
+
+---
+
+## 📜 Certifications
+
+MeitY and nasscom FutureSkills Prime, issued 27 December 2026. PDFs are in [`certificates/`](./certificates).
+
+| Certificate | Result | ID |
+|---|---|---|
+| Gen AI Certification Program | Gold, 100% | FSP/2026/12/10661778 |
+| Full Stack Web Development Hybrid Training Program | Gold, 95% | FSP/2026/12/10661187 |
+| Python Programming for Artificial Intelligence | Gold, 89% | FSP/2026/12/10661457 |
+| Course on Python | Gold, 81% | FSP/2026/12/10661605 |
 
 ---
 
 ## 🏆 Achievements
 
 - **CodeChef 3★** (max rating 1609) — 300+ problems solved, Silver Problem-Solver badge (`darshita_b21`)
-- **LeetCode** — 150+ problems across DP, binary search, and graphs (`darshita_bansal21`)
+- **LeetCode** — 200+ problems, 13 contests (rating 1507), 100 Days Badge 2026 (`darshita_bansal21`)
+- **Fastest Debugger** — won the debugging round at Code Conflux Showdown 2026
 - **Silver Medal** — Inter-IIIT Sports Meet 2024–25 (Table Tennis)
 
 ---
