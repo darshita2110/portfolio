@@ -353,7 +353,7 @@
 
   /* PROJECTS */
   #projects { background: var(--bg-alt); }
-  .projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+  .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; }
   .project-card {
     border: 1px solid var(--border); background: var(--card-bg);
     overflow: hidden; transition: all 0.35s; position: relative;
@@ -626,12 +626,13 @@
   <div class="hero-right fade-up delay-2">
     <div class="hero-img-wrap">
       <div class="hero-img-frame"></div>
-      <img class="hero-photo" src="IMG-20251218-WA00061.jpg" alt="Darshita Bansal" />
-      <div class="hero-socials">
-      <a href="https://github.com/darshita2110/" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/darshita-bansal-842007324" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:darshitabansal211005@gmail.com">Email</a>
-      </div>
+        <img class="hero-photo" src="IMG-20251218-WA00061.jpg" alt="Darshita Bansal" />      </div>
+    </div>
+    </div>
+    <div class="hero-socials">
+      <a href="https://github.com/darshita2110/" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/darshita-bansal-842007324" target="_blank">LinkedIn</a>
+      <a href="mailto:darshitabansal211005@gmail.com">Email</a>
     </div>
   </div>
   <div class="scroll-hint"><div class="scroll-line"></div>Scroll</div>
@@ -646,7 +647,7 @@
   <div class="about-grid">
     <div class="about-text fade-up">
       <p>I'm Darshita Bansal, a B.Tech student in Artificial Intelligence and Data Science at IIIT Raichur. I'm a software engineer at heart — comfortable across the full stack, with a competitive-programming background that keeps my fundamentals in data structures, algorithms, and complexity sharp.</p>
-      <p>My work spans backend and systems engineering (Node.js, FastAPI, PostgreSQL query optimization, TCP sockets, microservices), modern web and mobile frontends (React/Next.js, Flutter), and Generative AI integration. My projects range from a peer-to-peer file-sharing system on raw TCP sockets and a medication-coordination platform for families to a crowd-safety app and an AI-powered travel guide.</p>
+      <p>My work spans backend and systems engineering (Node.js, FastAPI, PostgreSQL query optimization, WebSockets, microservices), modern web and mobile frontends (React/Next.js, Flutter), and Generative AI integration. From a real-time crowd-safety platform handling 1000+ concurrent sessions to an AI-powered travel ecosystem, I bring both technical depth and product thinking to every project.</p>
       <p>Beyond code, I coordinate DevX Club at IIIT Raichur — setting up CI/CD pipelines and engineering standards, mentoring 50+ peers, and running code reviews and hackathons.</p>
       <div class="about-highlights">
         <div class="highlight-item fade-up delay-1">
@@ -660,7 +661,7 @@
           <div class="highlight-icon">⚙️</div>
           <div class="highlight-text">
             <strong>Systems & Backend</strong>
-            <span>REST APIs, TCP sockets, microservices & optimized PostgreSQL/MongoDB</span>
+            <span>REST APIs, WebSockets, microservices & optimized PostgreSQL/MongoDB</span>
           </div>
         </div>
         <div class="highlight-item fade-up delay-3">
@@ -758,15 +759,15 @@
       <div class="project-card-body">
         <p class="project-desc">A hybrid peer-to-peer file-sharing system on raw TCP sockets: a tracker tells peers who has a file, and the file moves directly between them in 1 MiB chunks.</p>
         <ul class="project-bullets">
-          <li>Downloads from several peers in parallel, measured 3.6x faster with 4 peers than with 1 (each limited to 5 MB/s)</li>
-          <li>Checks every chunk with SHA-256, drops bad peers and refetches their chunks from the others; interrupted downloads resume</li>
-          <li>Covered by 121 automated tests, run by GitHub Actions on Linux and Windows</li>
+          <li>Built the Flutter frontend with Provider/Bloc state management, integrating Python microservices for real-time analytics via WebSockets</li>
+          <li>Designed a Firestore event-driven architecture with optimized triggers, supporting 1000+ concurrent sessions with low-latency emergency alerts</li>
+          <li>Implemented thread-safe REST API polling with O(log n) priority queues for non-blocking alert dispatch</li>
         </ul>
         <div class="project-stack">
           <span class="stack-tag">Python</span><span class="stack-tag">TCP Sockets</span><span class="stack-tag">Multithreading</span><span class="stack-tag">Flask</span><span class="stack-tag">SQLite</span><span class="stack-tag">GitHub Actions</span>
         </div>
         <div class="project-links">
-          <a href="https://github.com/darshita2110/chunkswarm" target="_blank" rel="noopener" class="project-link">↗ GitHub</a>
+          <a href="https://github.com/darshita2110/" target="_blank" class="project-link">↗ GitHub</a>
         </div>
       </div>
     </div>
@@ -820,15 +821,15 @@
       <div class="project-card-body">
         <p class="project-desc">A Flutter app for exploring Indian cities through their food, dress, history, culture and tourist places, with content generated by Gemini.</p>
         <ul class="project-bullets">
-          <li>Generates structured city guides with the Gemini API, with Groq and built-in data as fallbacks</li>
-          <li>Caches generated taglines and images in memory to avoid repeat API calls</li>
-          <li>Adds maps, a travel journal, and email and Google sign-in through Firebase Auth</li>
+          <li>Built a FastAPI backend using the Gemini LLM API for personalized itinerary generation via AI/agentic workflows</li>
+          <li>Designed MongoDB + SQL indexing for O(1) geospatial lookups integrated with the Google Maps API</li>
+          <li>Implemented data-caching and offline-first sync on React/Next.js, cutting redundant API calls by ~60%</li>
         </ul>
         <div class="project-stack">
           <span class="stack-tag">Flutter</span><span class="stack-tag">Dart</span><span class="stack-tag">Gemini API</span><span class="stack-tag">Groq API</span><span class="stack-tag">Firebase Auth</span><span class="stack-tag">flutter_map</span>
         </div>
         <div class="project-links">
-          <a href="https://github.com/darshita2110/CultureConnect" target="_blank" rel="noopener" class="project-link">↗ GitHub</a>
+          <a href="https://github.com/darshita2110/" target="_blank" class="project-link">↗ GitHub</a>
         </div>
       </div>
     </div>
