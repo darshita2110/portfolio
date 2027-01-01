@@ -15,13 +15,14 @@
 
 ## 👩‍💻 About
 
-AI & Data Science student at **IIIT Raichur** with a strong foundation in data structures, algorithms, and system design. I build production-grade software across the stack — from Node.js and FastAPI backends with optimized PostgreSQL queries to React/Next.js and Flutter frontends — and weave Generative AI into real-world products.
+AI & Data Science student at **IIIT Raichur** with a strong foundation in data structures, algorithms, and system design. I build software across the stack — from Node.js and Python backends with PostgreSQL to Next.js and Flutter frontends — and weave Generative AI into real-world products.
 
-- 🎓 B.Tech in AI & Data Science · CGPA **8.34 / 10** · Class of 2028
-- 💼 Mobile App Developer Intern @ **Instabroad Medical**
-- 🛠 Coordinator @ **DevX Club** — mentoring 50+ developers
+- 🎓 B.Tech in AI & Data Science · CGPA **8.04 / 10** · Class of 2028
+- 💼 Former Mobile App Developer Intern @ **Instabroad Medical** (May 2026 – Dec 2026)
+- 🛠 Former Coordinator @ **DevX Club** (Jan 2026 – Dec 2026) — mentored 50+ peers
 - 🌐 Former Website Team Member @ **IIIT Raichur Official Site** (Nov 2024 – Sept 2025)
 - 🧮 CodeChef **3★ (1609)** · 500+ DSA problems across CodeChef & LeetCode
+- 🔎 Open to remote software development and full-stack internships
 - 📍 Raichur, Karnataka, India
 
 ---
@@ -38,31 +39,31 @@ Plain HTML, CSS and JavaScript with no build step. Open `index.html` in a browse
 `C/C++` `Python` `JavaScript (ES6+)` `TypeScript` `Go` `Java` `Dart` `SQL` `HTML5/CSS3`
 
 **Backend & Cloud**
-`Node.js (Express)` `Python (FastAPI, Flask)` `RESTful Web Services` `Firebase` `Java Spring`
+`Node.js (Express)` `Python (FastAPI, Flask)` `REST APIs` `JWT Authentication` `Firebase` `Java Spring`
 
 **Frontend & Mobile**
-`React.js` `Next.js (SSR/SSG)` `Flutter` `Tailwind CSS` `Redux/Context API`
+`React.js` `Next.js (SSR/SSG)` `Flutter` `Bootstrap` `Tailwind CSS` `Redux/Context API`
 
 **Databases**
-`PostgreSQL` `MySQL` `MongoDB` `Firestore` `Query Optimization` `Indexing` `Schema Design`
+`PostgreSQL` `MySQL` `MongoDB` `Firestore` `SQLite` `Query Optimization` `Indexing` `Schema Design`
 
 **AI / Generative AI**
 `Gemini API` `Prompt Engineering` `LLM / Agentic Workflows` `Gen AI Tools`
 
 **CS Fundamentals & DevOps**
-`DSA` `System Design` `OOP` `DBMS` `Operating Systems` `Microservices` `Git/GitHub` `Docker` `CI/CD (GitHub Actions)` `Agile/Scrum` `Vercel`
+`DSA` `System Design` `OOP` `DBMS` `Operating Systems` `Git/GitHub` `Docker` `CI/CD (GitHub Actions)` `Unit & Integration Testing` `Agile/Scrum` `Vercel`
 
 ---
 
 ## 🚀 Projects
 
-**[ChunkSwarm: Peer-to-Peer File Sharing](https://github.com/darshita2110/chunkswarm)**
+**[MediSync: Medication Coordination for Families](https://github.com/darshita2110/MediSync)** (in development)
+Tracks which doctor prescribed what, flags duplicate medicines across doctors, and keeps caregivers on one dose timeline. Express 5 and PostgreSQL API with JWT auth, four caregiver roles, a reminder worker and **76 backend tests** in CI.
+`Flutter` `Node.js/Express` `PostgreSQL` `JWT` `GitHub Actions`
+
+**[ChunkSwarm: Peer-to-Peer File Sharing](https://github.com/darshita2110/ChunkSwarm)**
 Hybrid P2P file sharing on raw TCP sockets, with parallel downloads from several peers (**3.6x faster with 4 peers** than with 1, each limited to 5 MB/s), per-chunk SHA-256 checks, resume, and **121 automated tests** in CI.
 `Python` `TCP Sockets` `Multithreading` `Flask` `SQLite` `GitHub Actions`
-
-**[MediSync: Medication Coordination for Families](https://github.com/darshita2110/MediSync)** (in development)
-Tracks which doctor prescribed what, flags duplicate medicines across doctors, and keeps caregivers on one dose timeline. Express 5 and PostgreSQL API with JWT auth, four caregiver roles and a reminder worker.
-`Flutter` `Node.js/Express` `PostgreSQL` `JWT` `GitHub Actions`
 
 **[CrowdBuddy: Crowd Management Platform](https://github.com/darshita2110/Crowd_Management_System)** (six-person team)
 Event-safety platform. I worked on the Flutter attendee app and integrated it with the team's FastAPI and MongoDB backend.
@@ -90,7 +91,7 @@ MeitY and nasscom FutureSkills Prime, issued 27 December 2026. PDFs are in [`cer
 ## 🏆 Achievements
 
 - **CodeChef 3★** (max rating 1609) — 300+ problems solved, Silver Problem-Solver badge (`darshita_b21`)
-- **LeetCode** — 200+ problems, 13 contests (rating 1507), 100 Days Badge 2026 (`darshita_bansal21`)
+- **LeetCode** — 200+ problems, 13 contests, 100 Days Badge 2026 (`darshita_bansal21`)
 - **Fastest Debugger** — won the debugging round at Code Conflux Showdown 2026
 - **Silver Medal** — Inter-IIIT Sports Meet 2024–25 (Table Tennis)
 
